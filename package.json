@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A learning-focused backend project where I practice Express.js, MongoDB, and API testing using Postman as part of my MERN stack journey.",
+  "keywords": [],
+  "homepage": "https://github.com/me-amit2810/Backend-code#readme",
+  "bugs": {
+    "url": "https://github.com/me-amit2810/Backend-code/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/me-amit2810/Backend-code.git"
+  },
+  "license": "ISC",
+  "author": "Amit Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.51.4",
+    "express": "^5.2.1"
+  }
+}
